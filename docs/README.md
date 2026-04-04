@@ -10,10 +10,15 @@ Quality is enforced through unit/integration tests, end-to-end smoke tests for c
 
 Process documents
 - [Project Management Overview](./octoacme-project-management-overview.md)
+- [Roles & Personas](./octoacme-roles-and-personas.md)
 - [Project Initiation Guide](./octoacme-project-initiation.md)
 - [Project Planning](./octoacme-project-planning.md)
 - [Execution & Tracking](./octoacme-execution-and-tracking.md)
 - [Risk Management & Communication](./octoacme-risks-and-communication.md)
 - [Release & Deployment](./octoacme-release-and-deployment.md)
 - [Retrospective & Continuous Improvement](./octoacme-retrospective-and-continuous-improvement.md)
-- [Roles & Personas](./octoacme-roles-and-personas.md)
+
+Templates & Checklists
+- [Project Charter Template](./octoacme-project-charter-template.md)
+- [Risk Register Template](./octoacme-risk-register-template.md)
+- [Definition of Done & Sprint Planning Checklist](./octoacme-definition-of-done-sprint-checklist.md)
