@@ -14,18 +14,23 @@ Applies to all cross-functional projects that deliver product features, services
 - Psychological safety: encourage feedback and learning.
 
 ## Core Roles
-- Project Manager (PM): coordinates delivery, schedules, risk, communications.
-- Product Manager (PdM): defines outcomes, prioritizes backlog, and measures success.
-- Developers: implement features, collaborate on design and testability.
-- QA/Testing: validate quality and acceptance criteria.
-- Stakeholders: provide inputs and approvals.
+- **Project Manager (PM)**: Coordinates delivery, schedules, risk, and communications.
+- **Product Manager (PdM)**: Defines outcomes, prioritizes backlog, and measures success.
+- **Developers**: Implement features, collaborate on design and testability.
+- **QA/Testing**: Validate quality and acceptance criteria.
+- **UX/UI Designer**: Crafts user experiences and ensures design consistency (as applicable).
+- **DevOps Engineer**: Manages infrastructure, CI/CD pipelines, and deployment (as applicable).
+- **Security Lead**: Oversees secure development practices and security reviews (as applicable).
+- **Technical Writer**: Maintains documentation and ensures process clarity (as applicable).
+- **Data Analyst**: Defines metrics, creates dashboards, and measures outcomes (as applicable).
+- **Stakeholders**: Provide inputs, approvals, and sponsor resources.
 
 ## Key Artifacts
-- Project Charter / One-pager
+- [Project Charter Template](./octoacme-project-charter-template.md) (Problem statement, scope, timeline, stakeholders)
 - Roadmap and Release Plan
 - Sprint/Iteration Backlog
-- Acceptance Criteria & Definition of Done
-- Risk Register
+- [Definition of Done Template & Sprint Planning Checklist](./octoacme-definition-of-done-sprint-checklist.md)
+- [Risk Register Template](./octoacme-risk-register-template.md)
 - Retrospective notes and action items
 
 ## Lifecycle (high-level)
